@@ -1,0 +1,42 @@
+
+body {background-color: #1a1a1a;overflow: hidden;margin: 0;display: flex;flex-direction: column;align-items: center;
+}
+.pixelescuro {width: 360px;height: 340px;margin-top: 20px;border: 20px solid green;position: relative;overflow: hidden;background-color: #e0e0e0;
+}
+#cenario-movel {position: absolute;width: 5000px;height: 100%;
+}
+.setadireita{width:50px;height: 50px;margin-top: 200px;margin-left: 200px;position: absolute;
+}
+.fundo{width:550px;height: 350px;position: absolute;
+}
+.fundo1{width:550px;height: 345px;margin-left: 550px;position: absolute;
+}
+.fundo2{width:550px;height: 345px;margin-left: 1050px;position: absolute;
+}
+.fundo3{width:550px;height: 345px;margin-left: 1450px;position: absolute;
+}
+.fundo4{width:550px;height: 345px;margin-left: 2000px;position: absolute;
+}
+.fundo5{width:550px;height: 345px;margin-left: 2550px;position: absolute;
+}
+.fundo6{width:550px;height: 345px;margin-left: 3100px;position: absolute;
+}
+.fundo7{width:550px;height: 345px;margin-left: 3650px;position: absolute;
+}
+.fundo8{width:550px;height: 345px;margin-left: 4200px;position: absolute;
+}
+.personagem {width: 140px;margin-top: -10px;height: auto;position: absolute;z-index: 10;transition: transform 0.1s; 
+}
+.escada-visual {position: absolute;bottom: 40px;width: 50px;height: 220px;background: repeating-linear-gradient(#8b4513, #8b4513 10px,#5d2e0c 10px, #5d2e0c 20px);border-left: 5px solid #3d1f08;border-right: 5px solid red;
+}
+.pixelclaro {width: 400px;height: 300px;background-color: green;position: relative;margin-top: 10px;
+}
+.controles img {width: 60px;cursor: pointer;position: absolute;user-select: none;touch-action: manipulation;
+}
+.direita { margin-top: 50px; margin-left: 15px; }
+.esquerda { margin-top: 50px; margin-left: 110px; }
+.atacar { margin-left: 160px; margin-top: 150px; }
+.pular { margin-left: 250px; margin-top: 150px; }
+.subir-decher { margin-left: 340px; margin-top: 150px; }
+.titulo {text-align: center;color: white;font-family: sans-serif;position: absolute;width: 100%;top: 10px;
+}

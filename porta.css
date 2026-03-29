@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.viewport {
+    width: 100%;
+    height: 45vh;
+    background: black;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 5px solid #000;
+}
+
+#mundo {
+    position: absolute;
+    width: 5000px;
+    height: 100%;
+}
+
+.fundo-cenario {
+    position: absolute;
+    height: 100%;
+    min-width: 100%;
+}
+
+#player {
+    width: 300px;
+    height: 150px;
+    position: absolute;
+    margin-top: 124px;
+    z-index: 10;
+    pointer-events: none; /* Evita que o clique no player atrapalhe o clique na porta */
+}
+
+.porta {
+    width: 300px;
+    height: 260px;
+    margin-left: -20px;
+    position: absolute;
+    bottom: -30px;
+    cursor: pointer;
+}
+
+.controles {
+    width: 100%;
+    height: 55vh;
+    background-image: url('https://i.ibb.co/WpfHgrxf/1774806469697.png');
+    position: relative;
+    background-size: cover;
+}
+
+.btn-seta {
+    width: 90px;
+    height: 90px;
+    border: 4px solid black;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.btn-y {
+    width: 90px;
+    height: 90px;
+    background: transparent;
+    border: 6px solid #a0ffa0;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnEsq { left: 30px; top: 40px; }
+#btnDir { left: 160px; top: 40px; }
+#btnY { right: 20px; top: 140px; }

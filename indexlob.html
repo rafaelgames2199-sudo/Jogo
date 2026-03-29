@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Mundo Root - Portas</title>
+  <link rel="stylesheet" href="porta.css">
+</head>
+<body>
+
+  <div class="viewport">
+     <div id="mundo">
+       <img src="https://i.ibb.co/vvR4HBm3/images.webp" alt="fundo" class="fundo-cenario">
+       
+       <img src="https://i.ibb.co/KjR57TfZ/pixel-art-porta-verde-nostalgica-ilustracao-digital-retro-com-padroes-geometricos-e-fundo-azul-12923.webp" class="porta" id="p0" style="left: 300px;" onclick="cliqueNaPorta(0)" ontouchstart="cliqueNaPorta(0)">
+       <img src="https://i.ibb.co/KjR57TfZ/pixel-art-porta-verde-nostalgica-ilustracao-digital-retro-com-padroes-geometricos-e-fundo-azul-12923.webp" class="porta" id="p1" style="left: 700px;" onclick="cliqueNaPorta(1)" ontouchstart="cliqueNaPorta(1)">
+       <img src="https://i.ibb.co/KjR57TfZ/pixel-art-porta-verde-nostalgica-ilustracao-digital-retro-com-padroes-geometricos-e-fundo-azul-12923.webp" class="porta" id="p2" style="left: 1100px;" onclick="cliqueNaPorta(2)" ontouchstart="cliqueNaPorta(2)">
+       <img src="https://i.ibb.co/KjR57TfZ/pixel-art-porta-verde-nostalgica-ilustracao-digital-retro-com-padroes-geometricos-e-fundo-azul-12923.webp" class="porta" id="p3" style="left: 1500px;" onclick="cliqueNaPorta(3)" ontouchstart="cliqueNaPorta(3)">
+
+       <img src="https://i.ibb.co/QjY2Rj5J/1774543393287-removebg-preview.webp" id="player" alt="Personagem">
+      </div>
+  </div>
+ 
+  <div class="controles">
+    <div class="btn-seta" id="btnEsq" onmousedown="iniciarMover('esq')" onmouseup="pararMover()" ontouchstart="iniciarMover('esq')" ontouchend="pararMover()">←</div>
+    <div class="btn-seta" id="btnDir" onmousedown="iniciarMover('dir')" onmouseup="pararMover()" ontouchstart="iniciarMover('dir')" ontouchend="pararMover()">→</div>
+    <div class="btn-y" id="btnY" onclick="entrarNaPorta()">Y</div>
+  </div>
+  
+  <script src="porta.js"></script>
+</body>
+</html>
